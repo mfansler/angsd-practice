@@ -1,6 +1,6 @@
 ---
-title: "Untitled"
-author: "Author"
+title: "Pushing an Rmarkdown file to GitHub"
+author: "Abeni Thomas"
 date: "`r format(Sys.time(), '%d %B %Y')`"
 output: 
   html_document: 
