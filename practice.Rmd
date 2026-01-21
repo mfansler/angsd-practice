@@ -1,6 +1,6 @@
 ---
-title: "Untitled"
-author: "Author"
+title: "Practice RMarkdown Document"
+author: "Nidhi Davarapalli"
 date: "`r format(Sys.time(), '%d %B %Y')`"
 output: 
   html_document: 
